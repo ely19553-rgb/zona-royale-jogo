@@ -1,0 +1,19 @@
+ZONA ROYALE — SALAS ONLINE
+
+Arquivos:
+- ZonaRoyale_Multiplayer_SALAS.html: cliente com botão SALAS ONLINE, criação de sala pública/privada, código de convite, lista de salas, entrada, saída e início sincronizado.
+- ZonaRoyale_server_SALAS.js: servidor Socket.IO com eventos de salas e preservação do matchmaking e sincronização de movimento existentes.
+
+INSTALAÇÃO NO RENDER
+1. Faça backup do server.js atual.
+2. Substitua o server.js do projeto pelo arquivo ZonaRoyale_server_SALAS.js (ou copie o conteúdo para o arquivo de entrada que seu serviço usa).
+3. Confirme que o projeto já instala express e socket.io. Se usa package.json, mantenha essas dependências.
+4. Faça commit/push ou envie o projeto atualizado ao Render e aguarde o deploy ficar Live.
+5. Hospede/abra o HTML atualizado ZonaRoyale_Multiplayer_SALAS.html.
+6. Nos celulares, conecte ao mesmo endereço do serviço Render. O botão SALAS ONLINE abre o painel de salas.
+
+OBSERVAÇÕES
+- O código atualizado foi validado com verificação de sintaxe JavaScript (node --check).
+- Não foi possível publicar no Render a partir desta conversa; o servidor só terá as novas funções depois de substituir o código e fazer novo deploy.
+- Salas privadas não aparecem na lista pública; os amigos entram usando o código e a senha, se configurada.
+- A partida começa com contagem regressiva sincronizada de 5 segundos.
